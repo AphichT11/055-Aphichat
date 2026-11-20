@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนนักศึกษาใหม่</title>
+</head>
+<body>
+
+    <header>
+        <h1>ระบบลงทะเบียนนักศึกษาใหม่</h1>
+        <p>กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง เพื่อใช้ในการลงทะเบียนเข้าศึกษา</p>
+    </header>
+
+    <main>
+        <form>
+
+            <fieldset>
+                <legend>ข้อมูลการเข้าสู่ระบบ</legend>
+               <input type="text" name="username" placeholder="ชื่อผู้ใช้" required>
+                <input type="password" name="password" placeholder="รหัสผ่าน" required>
+            </fieldset>
+            <fieldset>
+                <legend>ข้อมูลส่วนตัว</legend>
+               <input type="text" name="first_name" placeholder="นายอภิชาติ แก้วพฤกษ์" required>
+            <input type="email" name="email" placeholder="อีเมล" required>
+            <input type="date" name="dob" placeholder="วันเกิด" required>
+            <input type="radio" name="gender" value="male" required> ชาย
+            <input type="radio" name="gender" value="female" required> หญิง
+            </fieldset>
+
+            <fieldset>
+                <legend>ข้อมูลการศึกษา</legend>
+               <select name="program" required>
+                    <option value="">ปวช.1</option>
+                    <option value="it">ปวช.2</option>
+                    <option value="cs">ปวช.3</option>
+                    <option value="se">ปวส.1</option>
+                    <option value="se">ปวส.2</option>
+                </select>
+                <input type="text" name="school" placeholder="โรงเรียนที่จบ" required>
+            </fieldset>
+
+        </form>
+        <button type="submit">ลงทะเบียน</button>
+        <button type="reset">ล้างข้อมูล</button>
+    </main>
+
+    <footer>
+        <p>สงวนลิขสิทธิ์ &copy; 2026 แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+    </footer>
+
+</body>
+</html>
