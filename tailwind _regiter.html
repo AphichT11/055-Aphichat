@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ระบบลงทะเบียนนักศึกษาใหม่</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+    <header>
+        <h1 class="text-red-500 text-center bg-blue-500 text-2xl font-bold">ระบบลงทะเบียนนักศึกษาใหม่</h1>
+        <p class="p-4 m-4 border border-lg-300">กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง เพื่อใช้ในการลงทะเบียนเข้าศึกษา</p>
+    </header>
+
+     <div class="container max-w-3xl mx-auto bg-white p-6 my-8 rounded-lg shadow-md">
+        <main>
+            <form>
+
+               
+                <fieldset class="border border-gray-300 rounded-lg p-5 mb-6">
+                       <legend class="text-blue-600 font-bold text-lg px-2">ข้อมูลการเข้าสู่ระบบ</legend>
+
+                    <div class="mb-4">
+                        <label for="username" class="block text-sm font-medium text-gray-700">ชื่อผู้ใช้ (Username): <span class="required">*</span></label>
+                        <input type="text" id="username" name="username" required
+                           class="w-full border border-gray-300 rounded-md p-2 focus:outline-blue-500"
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="block text-sm font-medium text-gray-700">รหัสผ่าน (Password): <span class="required">*</span></label>
+                        <input type="password" id="password" name="password" required
+                               class="w-full border border-gray-300 rounded-md p-2 focus:outline-blue-500">
+                    </div>
+                   <fieldset class="border border-gray-300 rounded-lg p-5 mb-6">
+
+                <fieldset class="border border-gray-300 rounded-md p-4 mb-4">
+                    <legend class="text-lg font-bold text-gray-700">ข้อมูลส่วนตัว</legend>
+
+                    <div class="mb-4">
+                        <label for="fullname" class="block text-sm font-medium text-gray-700">ชื่อ-นามสกุล:</label>
+                        <input type="text" id="fullname" name="fullname" placeholder="เช่น อภิชาติ แก้วพฤกษ์" class="w-full border border-gray-300 rounded-md p-2 focus:outline-blue-500">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="email">อีเมล:</label>
+                        <input type="email" id="email" name="email">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="birthdate" class="block text-sm font-medium text-gray-700">วัน/เดือน/ปีเกิด:</label>
+                        <input type="date" id="birthdate" name="birthdate" class="w-full border border-gray-300 rounded-md p-2 focus:outline-blue-500">
+                    </div>
+
+                    <div class="form-group">
+                        <label>เพศ:</label>
+                        <input type="radio" id="gender-male" name="gender" value="male">
+                        <label for="gender-male">ชาย</label>
+
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">หญิง</label>
+
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">อื่นๆ</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>ข้อมูลการศึกษา</legend>
+
+                    <div class="mb-4">
+                        <label for="level" class="block text-sm font-medium text-gray-700">ระดับชั้น:</label>
+                        <select id="level" name="level" class="w-full border border-gray-300 rounded-md p-2 focus:outline-blue-500">
+                            <option value="vocc1">ปวช.1</option>
+                            <option value="vocc2">ปวช.2</option>
+                            <option value="vocc3">ปวช.3</option>
+                            <option value="vochc1">ปวส.1</option>
+                            <option value="vochc2">ปวส.2</option>
+                        </select>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="block text-sm font-medium text-gray-700">ความสนใจเพิ่มเติม:</label>
+
+                        <input type="checkbox" id="interest-web" name="interest" value="web_design">
+                        <label for="interest-web">Web Design</label>
+
+                        <input type="checkbox" id="interest-db" name="interest" value="database">
+                        <label for="interest-db">Database</label>
+
+                        <input type="checkbox" id="interest-coding" name="interest" value="coding">
+                        <label for="interest-coding">Coding</label>
+                    </div>
+
+                    <div class="mb-4>
+                        <label for="address">ที่อยู่ปัจจุบัน:</label>
+                        <textarea id="address" name="address" rows="4" cols="50"></textarea>
+                    </div>
+                </fieldset>
+
+                <p>
+                    <button type="submit">ลงทะเบียน</button>
+                    <button type="reset">ล้างข้อมูล</button>
+                </p>
+
+            </form>
+        </main>
+    </div>
+
+    <footer class="bg-gray-800 text-white text-center p-4">
+        <p>สงวนลิขสิทธิ์ 2026 แผนกวิชาเทคโนโลยีสารสนเทศ วิทยาลัยเทคนิคสุราษฎร์ธานี</p>
+    </footer>
+
+</body>
+</html>
